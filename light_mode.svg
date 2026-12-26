@@ -96,7 +96,7 @@
 
   <text x="382" y="438" class="section text">- GitHub Stats</text>
   <text x="382" y="465" class="row">
-    <tspan class="muted">. </tspan><tspan class="key">Repositories</tspan><tspan class="muted">: </tspan><tspan id="stat_repos" class="value">33</tspan>
+    <tspan class="muted">. </tspan><tspan class="key">Repositories</tspan><tspan class="muted">: </tspan><tspan id="stat_repos" class="value">34</tspan>
     <tspan class="muted">  |  </tspan><tspan class="key">Stars</tspan><tspan class="muted">: </tspan><tspan id="stat_stars" class="value">1</tspan>
     <tspan class="muted">  |  </tspan><tspan class="key">Followers</tspan><tspan class="muted">: </tspan><tspan id="stat_followers" class="value">0</tspan>
   </text>
